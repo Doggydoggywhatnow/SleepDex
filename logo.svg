@@ -1,10 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SleepDex logo">
-  <rect width="128" height="128" rx="28" fill="#1a1a1a"/>
-  <path d="M74 22a42 42 0 1 0 32 66A34 34 0 0 1 74 22z" fill="#ffb300"/>
-  <g fill="#ffb300">
-    <circle cx="96" cy="30" r="4"/>
-    <circle cx="108" cy="52" r="2.5"/>
-    <circle cx="84" cy="14" r="2.5"/>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232c5e"/><stop offset="1" stop-color="#0b1024"/></linearGradient>
+    <radialGradient id="glow" cx=".42" cy=".55" r=".5"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".35"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sky)"/>
+  <circle cx="54" cy="70" r="50" fill="url(#glow)"/>
+  <path d="M70 24a40 40 0 1 0 34 62A33 33 0 0 1 70 24z" fill="#ffe9a8"/>
+  <g fill="#c4b5ff">
+    <path d="M98 22l2.4 5.6L106 30l-5.6 2.4L98 38l-2.4-5.6L90 30l5.6-2.4z"/>
+    <circle cx="110" cy="54" r="2.5"/>
+    <circle cx="82" cy="14" r="2"/>
   </g>
-  <text x="52" y="82" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="34" font-weight="800" fill="#1a1a1a">Z<tspan font-size="22" dy="-8">z</tspan></text>
+  <text x="50" y="84" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="32" font-weight="800" fill="#0b1024">Z<tspan font-size="20" dy="-8">z</tspan></text>
 </svg>
