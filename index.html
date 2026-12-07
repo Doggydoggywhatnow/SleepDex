@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SleepDex</title>
+<meta name="description" content="SleepDex: a cited guide to sleep. Sleep stages, sleep hygiene, sleep deprivation hour by hour, alarm designs and free and open source alarm apps.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="SleepDex">
+<meta property="og:description" content="A cited guide to sleep: stages, hygiene, deprivation, alarms and open source alarm apps.">
+<meta property="og:image" content="logo.svg">
+</head>
+<body>
+<header>
+  <div class="container"><a class="logo" href="./"><img src="logo.svg" alt="" width="48" height="48"><span>SleepDex</span></a></div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Every <span class="hl">sleep</span> fact,<br>catalogued.</h1>
+    <p class="sub">With sources.</p>
+    <div class="quotes">
+      <blockquote>
+        <p>“About 1 in 3 U.S. adults don’t regularly get the recommended 7 hours of sleep.”</p>
+        <footer>Centers for Disease Control and Prevention<sup class="ref"><a href="#ref-1">1</a></sup></footer>
+      </blockquote>
+      <blockquote>
+        <p>“After 24 hours awake, impairment is similar to a blood alcohol content of 0.10%.”</p>
+        <footer>CDC / NIOSH<sup class="ref"><a href="#ref-2">2</a></sup></footer>
+      </blockquote>
+      <p class="proof"><a class="btn" href="#refs">See every source →</a></p>
+    </div>
+  </section>
+
+  <nav class="toc" aria-label="Contents">
+    <a href="#how-much"><span class="dex">#001</span>How much sleep</a>
+    <a href="#stages"><span class="dex">#002</span>Sleep stages</a>
+    <a href="#patterns"><span class="dex">#003</span>Sleep patterns</a>
+    <a href="#deprivation"><span class="dex">#004</span>Sleep deprivation, hour by hour</a>
+    <a href="#chronic"><span class="dex">#005</span>Long-term short sleep</a>
+    <a href="#hygiene"><span class="dex">#006</span>Sleep hygiene</a>
+    <a href="#alarms"><span class="dex">#007</span>Alarm designs</a>
+    <a href="#apps"><span class="dex">#008</span>Open source alarm apps</a>
+    <a href="#help"><span class="dex">#009</span>When to get help</a>
+    <a href="#resources"><span class="dex">#010</span>Further reading</a>
+  </nav>
+
+  <section id="how-much">
+    <h2><span class="dex">#001</span>How much sleep</h2>
+    <div class="card">
+      <p>Adults should regularly sleep <b>7 hours or more</b> a night<sup class="ref"><a href="#ref-3">3</a></sup>. Children need more, and the amount falls with age<sup class="ref"><a href="#ref-4">4</a></sup>.</p>
+      <table>
+        <thead><tr><th>Age</th><th>Recommended per 24 hours</th></tr></thead>
+        <tbody>
+          <tr><td>4–12 months</td><td>12–16 h (naps included)<sup class="ref"><a href="#ref-4">4</a></sup></td></tr>
+          <tr><td>1–2 years</td><td>11–14 h (naps included)<sup class="ref"><a href="#ref-4">4</a></sup></td></tr>
+          <tr><td>3–5 years</td><td>10–13 h (naps included)<sup class="ref"><a href="#ref-4">4</a></sup></td></tr>
+          <tr><td>6–12 years</td><td>9–12 h<sup class="ref"><a href="#ref-4">4</a></sup></td></tr>
+          <tr><td>13–18 years</td><td>8–10 h<sup class="ref"><a href="#ref-4">4</a></sup></td></tr>
+          <tr><td>Adults 18–60</td><td>7 h or more<sup class="ref"><a href="#ref-3">3</a></sup></td></tr>
+          <tr><td>Adults 65+</td><td>7–8 h<sup class="ref"><a href="#ref-5">5</a></sup></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="stages">
+    <h2><span class="dex">#002</span>Sleep stages</h2>
+    <div class="card">
+      <p>Sleep has two kinds: <b>non-REM</b> (stages N1, N2 and N3) and <b>REM</b> (rapid eye movement). A night runs through all stages about 4 to 6 times, in cycles of about 90 minutes<sup class="ref"><a href="#ref-6">6</a></sup>. Deep N3 sleep is concentrated early in the night, and REM periods grow longer towards morning<sup class="ref"><a href="#ref-6">6</a></sup>.</p>
+    </div>
+    <div class="grid">
+      <div class="card entry">
+        <h3><span class="dex">N1</span>Light sleep</h3>
+        <p>The shift from waking to sleep. Lasts about 1–5 minutes and makes up about 5% of total sleep<sup class="ref"><a href="#ref-6">6</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3><span class="dex">N2</span>Deeper sleep</h3>
+        <p>About 45% of total sleep. Brain recordings show <i>sleep spindles</i> and <i>K-complexes</i><sup class="ref"><a href="#ref-6">6</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3><span class="dex">N3</span>Deep (slow-wave) sleep</h3>
+        <p>The deepest non-REM stage, about 25% of sleep, with slow delta waves. It is the hardest stage to wake from<sup class="ref"><a href="#ref-6">6</a></sup>. Waking from it causes the worst grogginess (<i>sleep inertia</i>)<sup class="ref"><a href="#ref-7">7</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3><span class="dex">REM</span>Dream sleep</h3>
+        <p>About 25% of sleep. The eyes move quickly, the brain is active, and most other muscles are temporarily paralysed. Most vivid dreaming happens here<sup class="ref"><a href="#ref-6">6</a></sup>.</p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>What makes you sleepy</h3>
+      <p>The <b>two-process model</b> explains sleep timing with two forces: <b>sleep pressure</b>, which builds the longer you are awake and drains while you sleep, and the <b>circadian rhythm</b>, a roughly 24-hour internal clock<sup class="ref"><a href="#ref-8">8</a></sup>. Light in the evening, including light from screens, can delay that clock and the release of the sleep hormone melatonin<sup class="ref"><a href="#ref-9">9</a></sup>.</p>
+    </div>
+  </section>
+
+  <section id="patterns">
+    <h2><span class="dex">#003</span>Sleep patterns</h2>
+    <div class="grid">
+      <div class="card entry">
+        <h3>Monophasic</h3>
+        <p>One main block of sleep per night. The usual modern pattern.</p>
+      </div>
+      <div class="card entry">
+        <h3>Biphasic</h3>
+        <p>A main night sleep plus one daytime nap, such as a siesta. Short naps limit grogginess, because longer naps are more likely to reach deep sleep<sup class="ref"><a href="#ref-7">7</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Segmented</h3>
+        <p>A “first sleep” and “second sleep” with a waking spell between them. Historian A. Roger Ekirch found many records of this pattern in pre-industrial Europe<sup class="ref"><a href="#ref-10">10</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Polyphasic</h3>
+        <p>Several short sleeps spread through the day (for example “Uberman” or “Everyman” schedules). A 2021 National Sleep Foundation panel found <b>no evidence of benefit</b> and linked these schedules to worse physical health, mental health and performance<sup class="ref"><a href="#ref-11">11</a></sup>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="deprivation">
+    <h2><span class="dex">#004</span>Sleep deprivation, hour by hour</h2>
+    <div class="card">
+      <p>What happens to a healthy adult who stays awake, starting from one full day. The effects add up, and people are poor judges of how impaired they are<sup class="ref"><a href="#ref-12">12</a></sup>.</p>
+      <ol class="timeline">
+        <li><span class="when">17 hours awake</span>
+          <p>Performance is about as impaired as at a blood alcohol content of <b>0.05%</b><sup class="ref"><a href="#ref-2">2</a>,<a href="#ref-13">13</a></sup>.</p></li>
+        <li><span class="when">24 hours: one night without sleep</span>
+          <p>Impairment is similar to a blood alcohol content of <b>0.10%</b>, above the U.S. legal driving limit of 0.08%<sup class="ref"><a href="#ref-2">2</a>,<a href="#ref-14">14</a></sup>.</p>
+          <p>The amygdala, the brain’s emotional alarm, reacts much more strongly to upsetting images, and its connection to the calming prefrontal cortex weakens<sup class="ref"><a href="#ref-15">15</a></sup>.</p>
+          <p>The brain is worse at storing new memories<sup class="ref"><a href="#ref-16">16</a></sup>.</p>
+          <p>β-amyloid, a protein linked to Alzheimer’s disease, rises in parts of the brain after a single lost night<sup class="ref"><a href="#ref-17">17</a></sup>. In mice, sleep increases the clearance of such waste from the brain<sup class="ref"><a href="#ref-18">18</a></sup>.</p></li>
+        <li><span class="when">24–48 hours</span>
+          <p>Perceptual distortions, anxiety and disorientation begin to appear<sup class="ref"><a href="#ref-19">19</a></sup>.</p></li>
+        <li><span class="when">48–90 hours</span>
+          <p>Complex hallucinations and disordered thinking. Vision is the sense most often affected<sup class="ref"><a href="#ref-19">19</a></sup>.</p></li>
+        <li><span class="when">72 hours and beyond</span>
+          <p>Delusions appear, and the state comes to resemble acute psychosis. Normal sleep resolved the symptoms in many but not all cases<sup class="ref"><a href="#ref-19">19</a></sup>.</p></li>
+        <li><span class="when">264 hours (11 days)</span>
+          <p>In 1964 student Randy Gardner stayed awake 264 hours under the observation of sleep researcher William Dement. Afterwards he slept just over 14 hours<sup class="ref"><a href="#ref-20">20</a></sup>. Guinness World Records later stopped accepting attempts because of the risk<sup class="ref"><a href="#ref-20">20</a></sup>.</p></li>
+        <li><span class="when">Animal studies</span>
+          <p>Rats kept totally sleep-deprived died, or had to be euthanised, after 11–32 days<sup class="ref"><a href="#ref-21">21</a></sup>.</p></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>On the road</h3>
+      <p>U.S. police reports linked drowsy drivers to an estimated 91,000 crashes in 2017, with about 50,000 injuries and nearly 800 deaths. NHTSA says the real numbers are likely higher<sup class="ref"><a href="#ref-22">22</a></sup>.</p>
+    </div>
+  </section>
+
+  <section id="chronic">
+    <h2><span class="dex">#005</span>Long-term short sleep</h2>
+    <div class="card">
+      <ul class="facts">
+        <li><b>It adds up.</b> Sleeping 6 hours a night for two weeks impaired attention and memory as much as up to two nights of total sleep deprivation. Participants rated themselves only slightly sleepy<sup class="ref"><a href="#ref-12">12</a></sup>.</li>
+        <li><b>Blood sugar.</b> Six nights of 4 hours’ sleep impaired glucose tolerance in healthy young men<sup class="ref"><a href="#ref-23">23</a></sup>.</li>
+        <li><b>Appetite.</b> Two nights of 4 hours lowered leptin (the fullness hormone), raised ghrelin (the hunger hormone), and increased hunger<sup class="ref"><a href="#ref-24">24</a></sup>.</li>
+        <li><b>Immunity.</b> People who slept under 6 hours were about 4 times more likely to catch a cold when exposed to the virus than those who slept over 7<sup class="ref"><a href="#ref-25">25</a></sup>.</li>
+        <li><b>Heart.</b> Short sleepers had a higher risk of developing or dying from coronary heart disease and stroke<sup class="ref"><a href="#ref-26">26</a></sup>.</li>
+        <li><b>Lifespan.</b> Short sleep was associated with a 12% higher risk of death, and long sleep (usually 9 hours or more) with a 30% higher risk. These are associations, not proof of cause<sup class="ref"><a href="#ref-27">27</a></sup>.</li>
+        <li><b>Chronic disease.</b> Sleeping under 7 hours is associated with obesity, diabetes, high blood pressure, heart disease, stroke and frequent mental distress<sup class="ref"><a href="#ref-1">1</a></sup>.</li>
+        <li><b>Night shifts.</b> The WHO’s cancer agency classifies night shift work as “probably carcinogenic to humans” (Group 2A)<sup class="ref"><a href="#ref-28">28</a></sup>.</li>
+        <li><b>Weekend catch-up doesn’t fix it.</b> Sleeping in on weekends did not prevent the metabolic harm of short weekday sleep<sup class="ref"><a href="#ref-29">29</a></sup>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hygiene">
+    <h2><span class="dex">#006</span>Sleep hygiene</h2>
+    <div class="card">
+      <p>“Sleep hygiene” means everyday habits that make it easier to fall asleep and stay asleep<sup class="ref"><a href="#ref-30">30</a></sup>.</p>
+      <ul class="facts">
+        <li><b>Keep a fixed wake-up time</b>, weekends and holidays included<sup class="ref"><a href="#ref-30">30</a></sup>.</li>
+        <li><b>Stop caffeine at least 6 hours before bed.</b> 400 mg of caffeine taken 6 hours before bedtime still cut sleep by more than an hour, and participants did not notice<sup class="ref"><a href="#ref-31">31</a></sup>.</li>
+        <li><b>Dim screens in the evening.</b> Reading on a light-emitting e-reader before bed delayed sleep, suppressed melatonin and made people less alert the next morning, compared with a printed book<sup class="ref"><a href="#ref-9">9</a></sup>.</li>
+        <li><b>Don’t use alcohol as a sleep aid.</b> It helps you fall asleep faster but disrupts sleep in the second half of the night<sup class="ref"><a href="#ref-32">32</a></sup>.</li>
+        <li><b>Keep the bedroom cool, dark and quiet.</b> A common recommendation is about 15.6–20 °C (60–68 °F)<sup class="ref"><a href="#ref-33">33</a></sup>.</li>
+        <li><b>Keep naps short.</b> Long naps are more likely to reach deep sleep and leave you groggy<sup class="ref"><a href="#ref-7">7</a></sup>.</li>
+      </ul>
+      <p class="note"><b>Good to know:</b> for chronic insomnia, sleep hygiene on its own is not an effective treatment. The American Academy of Sleep Medicine advises against using it as the only therapy<sup class="ref"><a href="#ref-34">34</a></sup>. Cognitive behavioral therapy for insomnia (CBT-I) is the recommended first-line treatment<sup class="ref"><a href="#ref-35">35</a>,<a href="#ref-34">34</a></sup>.</p>
+    </div>
+  </section>
+
+  <section id="alarms">
+    <h2><span class="dex">#007</span>Alarm designs</h2>
+    <div class="grid">
+      <div class="card entry">
+        <h3>Human alarm</h3>
+        <p>Before cheap alarm clocks, workers in Britain and Ireland paid a “knocker-up” to tap on their windows with a long pole<sup class="ref"><a href="#ref-36">36</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Mechanical bell</h3>
+        <p>The wind-up clock with a hammer striking bells. American Levi Hutchins built a personal alarm clock in 1787, and Seth E. Thomas patented a mechanical wind-up alarm in 1876<sup class="ref"><a href="#ref-37">37</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Beeper and clock radio</h3>
+        <p>Electronic tones or a radio station at a set time. Simple and loud.</p>
+      </div>
+      <div class="card entry">
+        <h3>Melodic tone</h3>
+        <p>In a survey study, people who woke to sounds they rated as melodic reported less morning grogginess than people who woke to harsh tones<sup class="ref"><a href="#ref-38">38</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Sunrise (dawn simulation)</h3>
+        <p>A lamp brightens gradually before the alarm time. In a home study, artificial dawn reduced reported sleep inertia<sup class="ref"><a href="#ref-39">39</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Gradual volume</h3>
+        <p>The alarm starts quietly and gets louder, aiming to wake you gently instead of with a jolt.</p>
+      </div>
+      <div class="card entry">
+        <h3>Smart wake window</h3>
+        <p>The alarm watches you through sensors during a window (say, 30 minutes) and rings when you seem to be sleeping lightly. Consumer trackers estimate sleep stages from signals like movement and heart rate, not brain waves, so their stage guesses are approximate<sup class="ref"><a href="#ref-40">40</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Task to dismiss</h3>
+        <p>You must solve a maths problem, retype text or complete a sequence before it stops. The open source app Chrono offers these<sup class="ref"><a href="#ref-41">41</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Runaway clock</h3>
+        <p>“Clocky”, designed at the MIT Media Lab in 2005, rolls off the nightstand when you hit snooze, so you have to get up to find it<sup class="ref"><a href="#ref-42">42</a></sup>.</p>
+      </div>
+      <div class="card entry">
+        <h3>Vibration and bed shakers</h3>
+        <p>A wristband, phone or pad under the pillow vibrates. Useful for Deaf and hard-of-hearing people, and for not waking a partner.</p>
+      </div>
+      <div class="card entry">
+        <h3>Snooze</h3>
+        <p>In one study, 30 minutes of snoozing did not harm habitual snoozers’ sleep, mood or cortisol, and cognition was unchanged or slightly better. It was a small study of one morning<sup class="ref"><a href="#ref-43">43</a></sup>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <h2><span class="dex">#008</span>Free and open source alarm apps</h2>
+    <div class="card">
+      <p>All of these are free and open source: no ads, and the code is public. Most Android apps here install from <a href="https://f-droid.org/">F-Droid</a>, a store for free and open source apps. Browse <a href="https://f-droid.org/en/categories/alarm-clock/">F-Droid’s alarm clock category</a> for more<sup class="ref"><a href="#ref-44">44</a></sup>.</p>
+    </div>
+    <div class="grid">
+      <div class="card entry app">
+        <h3>Fossify Clock</h3>
+        <p class="meta">Android · GPL-3.0</p>
+        <p>Clean clock, alarm, timer and stopwatch from the Fossify project, a community fork of Simple Mobile Tools.</p>
+        <p class="links"><a href="https://f-droid.org/en/packages/org.fossify.clock/">F-Droid</a> · <a href="https://github.com/FossifyOrg/Clock">Source</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>Simple Alarm Clock</h3>
+        <p class="meta">Android</p>
+        <p>A long-running, focused alarm app by Yuriy Kulikov, with snooze and pre-alarm options.</p>
+        <p class="links"><a href="https://f-droid.org/en/packages/com.better.alarm/">F-Droid</a> · <a href="https://github.com/yuriykulikov/AlarmClock">Source</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>Chrono</h3>
+        <p class="meta">Android · GPL-3.0</p>
+        <p>Alarms with dismiss tasks (maths, retyping, sequences), plus timers, a stopwatch and world clocks.</p>
+        <p class="links"><a href="https://f-droid.org/en/packages/com.vicolo.chrono/">F-Droid</a> · <a href="https://github.com/vicolo-dev/chrono">Source</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>Clock</h3>
+        <p class="meta">Android</p>
+        <p>Based on the stock Android (AOSP) clock. It asks for no internet permission, so it works fully offline.</p>
+        <p class="links"><a href="https://f-droid.org/en/packages/com.best.deskclock/">F-Droid</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>aka Alarm</h3>
+        <p class="meta">Android 8+ · MIT</p>
+        <p>A smart alarm. It uses the microphone to pick a moment to wake you within a window you choose.</p>
+        <p class="links"><a href="https://f-droid.org/en/packages/com.aka.alarm/">F-Droid</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>Alarmio</h3>
+        <p class="meta">Android</p>
+        <p>A simple, good-looking alarm clock app.</p>
+        <p class="links"><a href="https://github.com/fennifith/Alarmio">Source</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>Plees Tracker</h3>
+        <p class="meta">Android · sleep log</p>
+        <p>Not an alarm. You record when you go to sleep and wake up, and it shows your averages. It does not use sensors.</p>
+        <p class="links"><a href="https://f-droid.org/en/packages/hu.vmiklos.plees_tracker/">F-Droid</a> · <a href="https://github.com/vmiklos/plees-tracker">Source</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>Gadgetbridge</h3>
+        <p class="meta">Android · wearables</p>
+        <p>Use supported fitness bands and smartwatches, including their sleep data and vibrating alarms, without the vendor’s cloud app.</p>
+        <p class="links"><a href="https://gadgetbridge.org/">Website</a> · <a href="https://f-droid.org/en/packages/nodomain.freeyourgadget.gadgetbridge/">F-Droid</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>KClock</h3>
+        <p class="meta">Linux (KDE Plasma, Plasma Mobile) · GPL-2.0+</p>
+        <p>KDE’s clock app with alarms, timers, a stopwatch and world clocks.</p>
+        <p class="links"><a href="https://apps.kde.org/kclock/">KDE Apps</a> · <a href="https://invent.kde.org/utilities/kclock">Source</a></p>
+      </div>
+      <div class="card entry app">
+        <h3>GNOME Clocks</h3>
+        <p class="meta">Linux (GNOME)</p>
+        <p>GNOME’s clock app with alarms, world clocks, a stopwatch and timers.</p>
+        <p class="links"><a href="https://apps.gnome.org/Clocks/">GNOME Apps</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2><span class="dex">#009</span>When to get help</h2>
+    <div class="card">
+      <ul class="facts">
+        <li><b>Trouble sleeping most nights for months?</b> That may be chronic insomnia. CBT-I is the recommended first treatment<sup class="ref"><a href="#ref-35">35</a></sup>. The U.S. Department of Veterans Affairs offers a free app, <a href="https://mobile.va.gov/app/cbt-i-coach">CBT-i Coach</a>.</li>
+        <li><b>Loud snoring, gasping or pauses in breathing, or heavy daytime sleepiness?</b> These can be signs of obstructive sleep apnea, which a sleep doctor can test for<sup class="ref"><a href="#ref-45">45</a></sup>.</li>
+        <li><b>Nodding off while driving?</b> Pull over. Drowsiness can’t be pushed through<sup class="ref"><a href="#ref-22">22</a></sup>.</li>
+      </ul>
+      <p class="src">SleepDex is a reference, not medical advice. See a doctor about ongoing sleep problems.</p>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2><span class="dex">#010</span>Further reading</h2>
+    <div class="card">
+      <ul class="facts">
+        <li><a href="https://sleepeducation.org/">SleepEducation.org</a>: patient information from the American Academy of Sleep Medicine.</li>
+        <li><a href="https://www.cdc.gov/sleep/">CDC: Sleep</a>: U.S. public health data and guidance.</li>
+        <li><a href="https://www.nhlbi.nih.gov/health/sleep-deprivation">NHLBI: Sleep Deprivation and Deficiency</a>: from the U.S. National Institutes of Health.</li>
+        <li><a href="https://www.sleepfoundation.org/">Sleep Foundation</a>: plain-language articles.</li>
+        <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK526132/">StatPearls: Physiology, Sleep Stages</a>: a short clinical overview.</li>
+        <li><a href="https://f-droid.org/en/categories/alarm-clock/">F-Droid: Alarm Clock apps</a>: more open source alarms.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="refs">
+    <h2>Sources</h2>
+    <div class="card">
+      <ol class="refs">
+        <li id="ref-1">Centers for Disease Control and Prevention (2016). <i>1 in 3 adults don’t get enough sleep</i> [press release, analysis of 2014 BRFSS data]. <a href="https://archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html">archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html</a></li>
+        <li id="ref-2">CDC / National Institute for Occupational Safety and Health. <i>Driver Fatigue on the Job</i>. <a href="https://www.cdc.gov/niosh/motor-vehicle/driver-fatigue">www.cdc.gov/niosh/motor-vehicle/driver-fatigue</a></li>
+        <li id="ref-3">Watson NF, et al. (2015). Recommended amount of sleep for a healthy adult: a joint consensus statement of the AASM and Sleep Research Society. <i>Journal of Clinical Sleep Medicine</i>, 11(6), 591–592. <a href="https://doi.org/10.5664/jcsm.4758">doi.org/10.5664/jcsm.4758</a></li>
+        <li id="ref-4">Paruthi S, et al. (2016). Recommended amount of sleep for pediatric populations: a consensus statement of the AASM. <i>Journal of Clinical Sleep Medicine</i>, 12(6), 785–786. <a href="https://doi.org/10.5664/jcsm.5866">doi.org/10.5664/jcsm.5866</a></li>
+        <li id="ref-5">Hirshkowitz M, et al. (2015). National Sleep Foundation’s sleep time duration recommendations. <i>Sleep Health</i>, 1(1), 40–43. <a href="https://doi.org/10.1016/j.sleh.2014.12.010">doi.org/10.1016/j.sleh.2014.12.010</a></li>
+        <li id="ref-6">Patel AK, Reddy V, Shumway KR, Araujo JF. <i>Physiology, Sleep Stages</i>. StatPearls Publishing (NCBI Bookshelf). <a href="https://www.ncbi.nlm.nih.gov/books/NBK526132/">www.ncbi.nlm.nih.gov/books/NBK526132/</a></li>
+        <li id="ref-7">Tassi P, Muzet A. (2000). Sleep inertia. <i>Sleep Medicine Reviews</i>, 4(4), 341–353. <a href="https://doi.org/10.1053/smrv.1999.0101">doi.org/10.1053/smrv.1999.0101</a></li>
+        <li id="ref-8">Borbély AA, Daan S, Wirz-Justice A, Deboer T. (2016). The two-process model of sleep regulation: a reappraisal. <i>Journal of Sleep Research</i>, 25(2), 131–143. <a href="https://doi.org/10.1111/jsr.12371">doi.org/10.1111/jsr.12371</a></li>
+        <li id="ref-9">Chang AM, Aeschbach D, Duffy JF, Czeisler CA. (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. <i>PNAS</i>, 112(4), 1232–1237. <a href="https://doi.org/10.1073/pnas.1418490112">doi.org/10.1073/pnas.1418490112</a></li>
+        <li id="ref-10">Ekirch AR. (2024). A look back at his 2001 <i>American Historical Review</i> article “Sleep We Have Lost” on segmented sleep. <i>Medical History</i>. <a href="https://doi.org/10.1017/mdh.2024.20">doi.org/10.1017/mdh.2024.20</a></li>
+        <li id="ref-11">Weaver MD, et al. (2021). Adverse impact of polyphasic sleep patterns in humans: report of the National Sleep Foundation sleep timing and variability consensus panel. <i>Sleep Health</i>, 7(3), 293–302. <a href="https://pubmed.ncbi.nlm.nih.gov/33795195/">pubmed.ncbi.nlm.nih.gov/33795195/</a></li>
+        <li id="ref-12">Van Dongen HPA, Maislin G, Mullington JM, Dinges DF. (2003). The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation. <i>Sleep</i>, 26(2), 117–126. <a href="https://pubmed.ncbi.nlm.nih.gov/12683469/">pubmed.ncbi.nlm.nih.gov/12683469/</a></li>
+        <li id="ref-13">Williamson AM, Feyer AM. (2000). Moderate sleep deprivation produces impairments in cognitive and motor performance equivalent to legally prescribed levels of alcohol intoxication. <i>Occupational and Environmental Medicine</i>, 57(10), 649–655. <a href="https://doi.org/10.1136/oem.57.10.649">doi.org/10.1136/oem.57.10.649</a></li>
+        <li id="ref-14">Dawson D, Reid K. (1997). Fatigue, alcohol and performance impairment. <i>Nature</i>, 388, 235. <a href="https://doi.org/10.1038/40775">doi.org/10.1038/40775</a></li>
+        <li id="ref-15">Yoo SS, Gujar N, Hu P, Jolesz FA, Walker MP. (2007). The human emotional brain without sleep: a prefrontal amygdala disconnect. <i>Current Biology</i>, 17(20), R877–R878. <a href="https://doi.org/10.1016/j.cub.2007.08.007">doi.org/10.1016/j.cub.2007.08.007</a></li>
+        <li id="ref-16">Yoo SS, Hu PT, Gujar N, Jolesz FA, Walker MP. (2007). A deficit in the ability to form new human memories without sleep. <i>Nature Neuroscience</i>, 10(3), 385–392. <a href="https://doi.org/10.1038/nn1851">doi.org/10.1038/nn1851</a></li>
+        <li id="ref-17">Shokri-Kojori E, et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. <i>PNAS</i>, 115(17), 4483–4488. <a href="https://doi.org/10.1073/pnas.1721694115">doi.org/10.1073/pnas.1721694115</a></li>
+        <li id="ref-18">Xie L, et al. (2013). Sleep drives metabolite clearance from the adult brain. <i>Science</i>, 342(6156), 373–377. <a href="https://doi.org/10.1126/science.1241224">doi.org/10.1126/science.1241224</a></li>
+        <li id="ref-19">Waters F, Chiu V, Atkinson A, Blom JD. (2018). Severe sleep deprivation causes hallucinations and a gradual progression toward psychosis with increasing time awake. <i>Frontiers in Psychiatry</i>, 9, 303. <a href="https://doi.org/10.3389/fpsyt.2018.00303">doi.org/10.3389/fpsyt.2018.00303</a></li>
+        <li id="ref-20">NPR (2024). <i>Lessons from sleeplessness: the 60th anniversary of Randy Gardner’s world record</i>. <a href="https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record">www.npr.org/2024/01/28/1227217274/sleep-deprivation-record</a></li>
+        <li id="ref-21">Everson CA, Bergmann BM, Rechtschaffen A. (1989). Sleep deprivation in the rat: III. Total sleep deprivation. <i>Sleep</i>, 12(1), 13–21. <a href="https://doi.org/10.1093/sleep/12.1.13">doi.org/10.1093/sleep/12.1.13</a></li>
+        <li id="ref-22">National Highway Traffic Safety Administration. <i>Drowsy Driving</i>. <a href="https://www.nhtsa.gov/risky-driving/drowsy-driving">www.nhtsa.gov/risky-driving/drowsy-driving</a></li>
+        <li id="ref-23">Spiegel K, Leproult R, Van Cauter E. (1999). Impact of sleep debt on metabolic and endocrine function. <i>The Lancet</i>, 354(9188), 1435–1439. <a href="https://doi.org/10.1016/S0140-6736(99)01376-8">doi.org/10.1016/S0140-6736(99)01376-8</a></li>
+        <li id="ref-24">Spiegel K, Tasali E, Penev P, Van Cauter E. (2004). Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite. <i>Annals of Internal Medicine</i>, 141(11), 846–850. <a href="https://doi.org/10.7326/0003-4819-141-11-200412070-00008">doi.org/10.7326/0003-4819-141-11-200412070-00008</a></li>
+        <li id="ref-25">Prather AA, Janicki-Deverts D, Hall MH, Cohen S. (2015). Behaviorally assessed sleep and susceptibility to the common cold. <i>Sleep</i>, 38(9), 1353–1359. <a href="https://doi.org/10.5665/sleep.4968">doi.org/10.5665/sleep.4968</a></li>
+        <li id="ref-26">Cappuccio FP, et al. (2011). Sleep duration predicts cardiovascular outcomes: a systematic review and meta-analysis of prospective studies. <i>European Heart Journal</i>, 32(12), 1484–1492. <a href="https://doi.org/10.1093/eurheartj/ehr007">doi.org/10.1093/eurheartj/ehr007</a></li>
+        <li id="ref-27">Cappuccio FP, et al. (2010). Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies. <i>Sleep</i>, 33(5), 585–592. <a href="https://doi.org/10.1093/sleep/33.5.585">doi.org/10.1093/sleep/33.5.585</a></li>
+        <li id="ref-28">International Agency for Research on Cancer (2020). <i>IARC Monographs Volume 124: Night Shift Work</i>. <a href="https://publications.iarc.who.int/593">publications.iarc.who.int/593</a></li>
+        <li id="ref-29">Depner CM, et al. (2019). Ad libitum weekend recovery sleep fails to prevent metabolic dysregulation during a repeating pattern of insufficient sleep and weekend recovery sleep. <i>Current Biology</i>, 29(6), 957–967. <a href="https://doi.org/10.1016/j.cub.2019.01.069">doi.org/10.1016/j.cub.2019.01.069</a></li>
+        <li id="ref-30">American Academy of Sleep Medicine, SleepEducation.org. <i>Healthy Sleep Habits</i>. <a href="https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/">sleepeducation.org/healthy-sleep/healthy-sleep-habits/</a></li>
+        <li id="ref-31">Drake C, Roehrs T, Shambroom J, Roth T. (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. <i>Journal of Clinical Sleep Medicine</i>, 9(11), 1195–1200. <a href="https://doi.org/10.5664/jcsm.3170">doi.org/10.5664/jcsm.3170</a></li>
+        <li id="ref-32">Ebrahim IO, Shapiro CM, Williams AJ, Fenwick PB. (2013). Alcohol and sleep I: effects on normal sleep. <i>Alcoholism: Clinical and Experimental Research</i>, 37(4), 539–549. <a href="https://doi.org/10.1111/acer.12006">doi.org/10.1111/acer.12006</a></li>
+        <li id="ref-33">Sleep Foundation. <i>Best Temperature for Sleep</i>. <a href="https://www.sleepfoundation.org/bedroom-environment/best-temperature-for-sleep">www.sleepfoundation.org/bedroom-environment/best-temperature-for-sleep</a></li>
+        <li id="ref-34">Edinger JD, et al. (2021). Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline. <i>Journal of Clinical Sleep Medicine</i>, 17(2), 255–262. <a href="https://doi.org/10.5664/jcsm.8986">doi.org/10.5664/jcsm.8986</a></li>
+        <li id="ref-35">Qaseem A, et al. (2016). Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians. <i>Annals of Internal Medicine</i>, 165(2), 125–133. <a href="https://doi.org/10.7326/M15-2175">doi.org/10.7326/M15-2175</a></li>
+        <li id="ref-36">Wikipedia. <i>Knocker-up</i>. <a href="https://en.wikipedia.org/wiki/Knocker-up">en.wikipedia.org/wiki/Knocker-up</a></li>
+        <li id="ref-37">Wikipedia. <i>Alarm clock</i> (history section). <a href="https://en.wikipedia.org/wiki/Alarm_clock">en.wikipedia.org/wiki/Alarm_clock</a></li>
+        <li id="ref-38">McFarlane SJ, Garcia JE, Verhagen DS, Dyer AG. (2020). Alarm tones, music and their elements: an analysis of reported waking sounds to counteract sleep inertia. <i>PLOS ONE</i>, 15(1), e0215788. <a href="https://doi.org/10.1371/journal.pone.0215788">doi.org/10.1371/journal.pone.0215788</a></li>
+        <li id="ref-39">Gimenez MC, et al. (2010). Effects of artificial dawn on subjective ratings of sleep inertia and dim light melatonin onset. <i>Chronobiology International</i>, 27(6), 1219–1241. <a href="https://doi.org/10.3109/07420528.2010.496912">doi.org/10.3109/07420528.2010.496912</a></li>
+        <li id="ref-40">de Zambotti M, Cellini N, Goldstone A, Colrain IM, Baker FC. (2019). Wearable sleep technology in clinical and research settings. <i>Medicine &amp; Science in Sports &amp; Exercise</i>, 51(7), 1538–1557. <a href="https://doi.org/10.1249/MSS.0000000000001947">doi.org/10.1249/MSS.0000000000001947</a></li>
+        <li id="ref-41">Chrono on F-Droid (app listing). <a href="https://f-droid.org/en/packages/com.vicolo.chrono/">f-droid.org/en/packages/com.vicolo.chrono/</a></li>
+        <li id="ref-42">MIT News (2005). <i>Clocky earns grad student 15 minutes of fame</i>. <a href="https://news.mit.edu/2005/clocky-earns-grad-student-15-minutes-fame">news.mit.edu/2005/clocky-earns-grad-student-15-minutes-fame</a></li>
+        <li id="ref-43">Sundelin T, Landry S, Axelsson J. (2023). Is snoozing losing? Why intermittent morning alarms are used and how they affect sleep, cognition, cortisol, and mood. <i>Journal of Sleep Research</i>, e14054. <a href="https://doi.org/10.1111/jsr.14054">doi.org/10.1111/jsr.14054</a></li>
+        <li id="ref-44">F-Droid. <i>Alarm Clock</i> category. <a href="https://f-droid.org/en/categories/alarm-clock/">f-droid.org/en/categories/alarm-clock/</a></li>
+        <li id="ref-45">American Academy of Sleep Medicine, SleepEducation.org. <i>Obstructive Sleep Apnea</i>. <a href="https://sleepeducation.org/sleep-disorders/obstructive-sleep-apnea/">sleepeducation.org/sleep-disorders/obstructive-sleep-apnea/</a></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site">No scripts. No tracking. Not medical advice.</footer>
+</body>
+</html>

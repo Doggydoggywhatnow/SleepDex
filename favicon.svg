@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SleepDex logo">
+  <rect width="128" height="128" rx="28" fill="#1a1a1a"/>
+  <path d="M74 22a42 42 0 1 0 32 66A34 34 0 0 1 74 22z" fill="#ffb300"/>
+  <g fill="#ffb300">
+    <circle cx="96" cy="30" r="4"/>
+    <circle cx="108" cy="52" r="2.5"/>
+    <circle cx="84" cy="14" r="2.5"/>
+  </g>
+  <text x="52" y="82" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="34" font-weight="800" fill="#1a1a1a">Z<tspan font-size="22" dy="-8">z</tspan></text>
+</svg>
