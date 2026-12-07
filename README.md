@@ -43,3 +43,8 @@ Served with GitHub Pages from the `main` branch, root folder.
 ## Not medical advice
 
 SleepDex is a reference. See a doctor about ongoing sleep problems.
+
+## License
+
+Released into the public domain under [The Unlicense](LICENSE).
+The cited studies and linked sources belong to their own authors and publishers.
